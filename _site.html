@@ -1,0 +1,1365 @@
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legenda Express — Textos que ajudam pequenos negócios a vender</title>
+  <meta name="description" content="Site de divulgação para serviço de criação de legendas, textos curtos e mensagens promocionais para pequenos negócios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f5efe6;
+      --paper:#fbf7f1;
+      --ink:#171412;
+      --muted:#655a52;
+      --line:rgba(23,20,18,.12);
+      --accent:#b5542f;
+      --accent-2:#274c45;
+      --accent-3:#d8b36a;
+      --shadow:0 20px 60px rgba(33,24,17,.08);
+      --radius:22px;
+      --max:1200px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(216,179,106,.16), transparent 24%),
+        radial-gradient(circle at 85% 18%, rgba(181,84,47,.10), transparent 22%),
+        linear-gradient(180deg, #f8f2ea 0%, var(--bg) 100%);
+      color:var(--ink);
+      font-family:"Space Grotesk", sans-serif;
+      line-height:1.5;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      background:
+        linear-gradient(rgba(23,20,18,.02), rgba(23,20,18,.02)),
+        repeating-linear-gradient(
+          90deg,
+          transparent 0,
+          transparent 79px,
+          rgba(23,20,18,.03) 80px
+        );
+      opacity:.5;
+      z-index:-1;
+    }
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%}
+    .container{width:min(calc(100% - 2rem), var(--max)); margin-inline:auto}
+    .reveal{
+      opacity:0;
+      transform:translateY(30px);
+      transition:opacity .8s ease, transform .8s ease;
+    }
+    .reveal.visible{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    .stagger-1{animation-delay:.08s}
+    .stagger-2{animation-delay:.16s}
+    .stagger-3{animation-delay:.24s}
+    .stagger-4{animation-delay:.32s}
+
+    @keyframes introUp{
+      from{opacity:0; transform:translateY(36px)}
+      to{opacity:1; transform:translateY(0)}
+    }
+
+    .intro{
+      opacity:0;
+      animation:introUp .9s cubic-bezier(.2,.8,.2,1) forwards;
+    }
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:20;
+      backdrop-filter:blur(14px);
+      background:rgba(251,247,241,.72);
+      border-bottom:1px solid rgba(23,20,18,.08);
+    }
+
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:1rem;
+      min-height:74px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:.85rem;
+      font-weight:700;
+      letter-spacing:.02em;
+    }
+
+    .brand-mark{
+      width:42px;
+      height:42px;
+      border-radius:12px;
+      position:relative;
+      background:
+        linear-gradient(135deg, var(--accent), #7b3620);
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.3), var(--shadow);
+      overflow:hidden;
+    }
+
+    .brand-mark::before,
+    .brand-mark::after{
+      content:"";
+      position:absolute;
+      background:#fff3e6;
+      border-radius:999px;
+    }
+
+    .brand-mark::before{
+      width:22px;
+      height:4px;
+      left:10px;
+      top:12px;
+      box-shadow:0 8px 0 #fff3e6, 0 16px 0 #fff3e6;
+    }
+
+    .brand-mark::after{
+      width:8px;
+      height:8px;
+      right:8px;
+      bottom:8px;
+      background:var(--accent-3);
+    }
+
+    .brand span{
+      font-size:1rem;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:1.25rem;
+      align-items:center;
+      color:var(--muted);
+      font-size:.96rem;
+    }
+
+    .nav-links a{
+      position:relative;
+    }
+
+    .nav-links a::after{
+      content:"";
+      position:absolute;
+      left:0;
+      bottom:-4px;
+      width:0;
+      height:2px;
+      background:var(--accent);
+      transition:width .3s ease;
+    }
+
+    .nav-links a:hover::after{width:100%}
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:.7rem;
+      min-height:50px;
+      padding:0 1.15rem;
+      border-radius:999px;
+      border:1px solid transparent;
+      font-weight:700;
+      cursor:pointer;
+      transition:transform .2s ease, box-shadow .25s ease, background .25s ease, border-color .25s ease;
+      will-change:transform;
+    }
+
+    .btn:hover{
+      transform:translateY(-2px) scale(1.01);
+    }
+
+    .btn:active{
+      transform:translateY(0) scale(.98);
+    }
+
+    .btn-primary{
+      background:var(--ink);
+      color:#f8f2ea;
+      box-shadow:0 16px 40px rgba(23,20,18,.16);
+    }
+
+    .btn-primary:hover{
+      background:#090807;
+      box-shadow:0 18px 44px rgba(23,20,18,.22);
+    }
+
+    .btn-secondary{
+      background:rgba(255,255,255,.42);
+      border-color:rgba(23,20,18,.12);
+      color:var(--ink);
+      backdrop-filter:blur(10px);
+    }
+
+    .hero{
+      padding:clamp(2rem, 4vw, 3rem) 0 4.5rem;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:2rem;
+      align-items:end;
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:.6rem;
+      padding:.45rem .8rem;
+      border:1px solid rgba(23,20,18,.1);
+      border-radius:999px;
+      background:rgba(255,255,255,.5);
+      color:var(--muted);
+      font-size:.87rem;
+      backdrop-filter:blur(8px);
+    }
+
+    .dot{
+      width:8px;
+      height:8px;
+      border-radius:50%;
+      background:var(--accent-2);
+      box-shadow:0 0 0 6px rgba(39,76,69,.12);
+    }
+
+    h1,h2,h3{
+      font-family:"Cormorant Garamond", serif;
+      line-height:.95;
+      letter-spacing:-.03em;
+      margin:0;
+      font-weight:700;
+    }
+
+    h1{
+      font-size:clamp(3.4rem, 10vw, 7.6rem);
+      margin-top:1rem;
+      max-width:11ch;
+    }
+
+    .hero-copy p{
+      max-width:58ch;
+      color:var(--muted);
+      font-size:clamp(1rem, 2vw, 1.15rem);
+      margin:1.25rem 0 0;
+    }
+
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:.9rem;
+      margin-top:1.8rem;
+    }
+
+    .hero-meta{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0,1fr));
+      gap:1rem;
+      margin-top:2.3rem;
+      padding-top:1.4rem;
+      border-top:1px solid var(--line);
+    }
+
+    .hero-meta strong{
+      display:block;
+      font-size:1.15rem;
+      margin-bottom:.25rem;
+    }
+
+    .hero-meta span{
+      color:var(--muted);
+      font-size:.92rem;
+    }
+
+    .hero-art{
+      position:relative;
+      min-height:560px;
+      display:grid;
+      align-items:end;
+    }
+
+    .poster{
+      position:relative;
+      background:linear-gradient(180deg, rgba(255,255,255,.56), rgba(255,255,255,.18));
+      border:1px solid rgba(23,20,18,.08);
+      border-radius:32px;
+      padding:1rem;
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(18px);
+      overflow:hidden;
+    }
+
+    .poster::before{
+      content:"";
+      position:absolute;
+      inset:auto -20% -28% auto;
+      width:260px;
+      height:260px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(216,179,106,.6) 0%, rgba(216,179,106,0) 65%);
+      filter:blur(12px);
+    }
+
+    .social-frame{
+      aspect-ratio:4 / 5;
+      background:linear-gradient(180deg, #fff8f1, #f2e8dc);
+      border-radius:24px;
+      border:1px solid rgba(23,20,18,.08);
+      overflow:hidden;
+      display:grid;
+      grid-template-rows:auto 1fr auto;
+      position:relative;
+    }
+
+    .social-top{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:1rem 1rem .7rem;
+      border-bottom:1px solid rgba(23,20,18,.08);
+      background:rgba(255,255,255,.54);
+    }
+
+    .profile{
+      display:flex;
+      align-items:center;
+      gap:.75rem;
+    }
+
+    .avatar{
+      width:42px;
+      height:42px;
+      border-radius:50%;
+      background:
+        radial-gradient(circle at 35% 35%, #f6d4b1 0 24%, transparent 25%),
+        radial-gradient(circle at 55% 32%, #171412 0 4%, transparent 5%),
+        radial-gradient(circle at 43% 32%, #171412 0 4%, transparent 5%),
+        radial-gradient(circle at 50% 58%, #b5542f 0 9%, transparent 10%),
+        linear-gradient(180deg, #2f2b29 0 25%, #c68b68 26% 70%, #6a3f2b 71% 100%);
+      box-shadow:inset 0 0 0 2px rgba(255,255,255,.6);
+    }
+
+    .profile b{
+      display:block;
+      font-size:.95rem;
+    }
+
+    .profile span{
+      color:var(--muted);
+      font-size:.82rem;
+    }
+
+    .feed-visual{
+      position:relative;
+      padding:1rem;
+      display:grid;
+      place-items:center;
+      overflow:hidden;
+      background:
+        linear-gradient(135deg, rgba(39,76,69,.08), rgba(181,84,47,.04)),
+        radial-gradient(circle at 20% 20%, rgba(181,84,47,.18), transparent 28%);
+    }
+
+    .feed-blob{
+      width:min(92%, 340px);
+      aspect-ratio:1;
+      border-radius:34% 66% 62% 38% / 40% 39% 61% 60%;
+      background:
+        linear-gradient(140deg, var(--accent) 0%, #8e4126 38%, var(--accent-2) 100%);
+      position:relative;
+      box-shadow:0 30px 60px rgba(39,76,69,.18);
+      transform:rotate(-7deg);
+    }
+
+    .feed-blob::before{
+      content:"POSTE MAIS. VENDA MELHOR.";
+      position:absolute;
+      inset:12% 12%;
+      color:#fff9f3;
+      font-family:"Cormorant Garamond", serif;
+      font-size:clamp(2rem, 4vw, 3.2rem);
+      line-height:.88;
+      display:flex;
+      align-items:flex-end;
+      letter-spacing:-.04em;
+    }
+
+    .feed-note{
+      position:absolute;
+      right:1rem;
+      bottom:1.2rem;
+      width:min(72%, 240px);
+      background:rgba(251,247,241,.78);
+      border:1px solid rgba(23,20,18,.08);
+      backdrop-filter:blur(12px);
+      border-radius:18px;
+      padding:.95rem;
+      box-shadow:var(--shadow);
+      font-size:.92rem;
+    }
+
+    .social-bottom{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:1rem;
+      padding:.95rem 1rem 1rem;
+      background:rgba(255,255,255,.54);
+      border-top:1px solid rgba(23,20,18,.08);
+    }
+
+    .icon-row{
+      display:flex;
+      gap:.8rem;
+      color:var(--muted);
+      font-weight:700;
+      font-size:.95rem;
+    }
+
+    .mini-chip{
+      display:inline-flex;
+      align-items:center;
+      gap:.45rem;
+      padding:.42rem .7rem;
+      border-radius:999px;
+      background:rgba(39,76,69,.08);
+      color:var(--accent-2);
+      font-size:.82rem;
+      font-weight:700;
+    }
+
+    section{
+      padding:4.5rem 0;
+    }
+
+    .section-head{
+      display:grid;
+      grid-template-columns:1.1fr .9fr;
+      gap:2rem;
+      align-items:end;
+      margin-bottom:2rem;
+    }
+
+    h2{
+      font-size:clamp(2.4rem, 6vw, 4.6rem);
+      max-width:10ch;
+    }
+
+    .section-head p{
+      color:var(--muted);
+      max-width:58ch;
+      justify-self:end;
+    }
+
+    .connect{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:1.25rem;
+    }
+
+    .panel{
+      background:rgba(255,255,255,.46);
+      border:1px solid rgba(23,20,18,.08);
+      border-radius:28px;
+      padding:1.35rem;
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(16px);
+      min-height:100%;
+    }
+
+    .panel h3{
+      font-size:2rem;
+      margin-bottom:.75rem;
+    }
+
+    .site-preview{
+      display:grid;
+      gap:1rem;
+    }
+
+    .browser{
+      border-radius:22px;
+      overflow:hidden;
+      border:1px solid rgba(23,20,18,.08);
+      background:var(--paper);
+    }
+
+    .browser-bar{
+      display:flex;
+      align-items:center;
+      gap:.45rem;
+      padding:.8rem .95rem;
+      border-bottom:1px solid rgba(23,20,18,.08);
+      background:#f2e7d8;
+    }
+
+    .browser-bar i{
+      width:10px;
+      height:10px;
+      border-radius:50%;
+      display:block;
+      background:#c98f74;
+    }
+    .browser-bar i:nth-child(2){background:#d8b36a}
+    .browser-bar i:nth-child(3){background:#5f8f85}
+
+    .browser-url{
+      margin-left:.6rem;
+      font-size:.82rem;
+      color:var(--muted);
+      padding:.35rem .7rem;
+      border-radius:999px;
+      background:rgba(255,255,255,.7);
+      border:1px solid rgba(23,20,18,.06);
+    }
+
+    .browser-body{
+      padding:1.2rem;
+      display:grid;
+      gap:1rem;
+    }
+
+    .hero-mini{
+      border-radius:18px;
+      min-height:220px;
+      padding:1.2rem;
+      color:#fff8f2;
+      display:grid;
+      align-content:space-between;
+      background:
+        linear-gradient(135deg, rgba(39,76,69,.92), rgba(25,31,29,.96)),
+        radial-gradient(circle at 80% 20%, rgba(216,179,106,.35), transparent 20%);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero-mini::after{
+      content:"";
+      position:absolute;
+      right:-30px;
+      bottom:-40px;
+      width:180px;
+      height:180px;
+      border-radius:44% 56% 57% 43% / 47% 35% 65% 53%;
+      background:linear-gradient(135deg, rgba(216,179,106,.95), rgba(181,84,47,.94));
+      opacity:.92;
+      transform:rotate(18deg);
+    }
+
+    .hero-mini h4{
+      position:relative;
+      z-index:1;
+      font-family:"Cormorant Garamond", serif;
+      font-size:2.2rem;
+      line-height:.92;
+      margin:0;
+      max-width:7ch;
+    }
+
+    .hero-mini p{
+      position:relative;
+      z-index:1;
+      max-width:28ch;
+      margin:0;
+      color:rgba(255,248,242,.82);
+      font-size:.94rem;
+    }
+
+    .mini-sections{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:.85rem;
+    }
+
+    .mini-block{
+      padding:1rem;
+      border-radius:18px;
+      background:#fffaf4;
+      border:1px solid rgba(23,20,18,.08);
+      min-height:120px;
+    }
+
+    .mini-block b{
+      display:block;
+      margin-bottom:.35rem;
+    }
+
+    .mini-block span{
+      color:var(--muted);
+      font-size:.92rem;
+    }
+
+    .social-plan{
+      display:grid;
+      gap:1rem;
+    }
+
+    .profile-card{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:1rem;
+      padding:1rem;
+      border:1px solid rgba(23,20,18,.08);
+      border-radius:20px;
+      background:linear-gradient(180deg, #fff8f1, #f6ede1);
+    }
+
+    .username{
+      font-size:1.05rem;
+      font-weight:700;
+    }
+
+    .handle{
+      color:var(--muted);
+      font-size:.92rem;
+    }
+
+    .pill{
+      padding:.42rem .7rem;
+      border-radius:999px;
+      border:1px solid rgba(23,20,18,.08);
+      background:rgba(255,255,255,.6);
+      font-size:.82rem;
+      font-weight:700;
+    }
+
+    .feed-grid{
+      display:grid;
+      grid-template-columns:repeat(3, 1fr);
+      gap:.75rem;
+    }
+
+    .feed-post{
+      aspect-ratio:1/1;
+      border-radius:18px;
+      border:1px solid rgba(23,20,18,.08);
+      padding:.85rem;
+      overflow:hidden;
+      position:relative;
+      display:flex;
+      align-items:flex-end;
+      background:
+        linear-gradient(135deg, rgba(181,84,47,.14), rgba(39,76,69,.12));
+      font-size:.88rem;
+      color:var(--ink);
+      font-weight:700;
+    }
+
+    .feed-post:nth-child(2){
+      background:linear-gradient(135deg, rgba(39,76,69,.18), rgba(216,179,106,.18));
+    }
+
+    .feed-post:nth-child(3){
+      background:linear-gradient(135deg, rgba(216,179,106,.22), rgba(181,84,47,.12));
+    }
+
+    .how{
+      display:grid;
+      grid-template-columns:repeat(3, 1fr);
+      gap:1rem;
+    }
+
+    .step{
+      padding:1.4rem 1.2rem 1.2rem;
+      border-top:1px solid var(--line);
+      position:relative;
+    }
+
+    .step-num{
+      font-family:"Cormorant Garamond", serif;
+      font-size:3.2rem;
+      color:var(--accent);
+      line-height:.8;
+      margin-bottom:.65rem;
+    }
+
+    .step p{
+      color:var(--muted);
+      margin:.5rem 0 0;
+      max-width:26ch;
+    }
+
+    .offers{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:1.2rem;
+      align-items:start;
+    }
+
+    .offer-copy{
+      padding-right:1rem;
+    }
+
+    .list{
+      display:grid;
+      gap:.8rem;
+      margin-top:1.1rem;
+    }
+
+    .list-item{
+      display:flex;
+      gap:.8rem;
+      align-items:flex-start;
+      padding:.85rem 0;
+      border-bottom:1px solid var(--line);
+    }
+
+    .list-item i{
+      width:12px;
+      height:12px;
+      border-radius:50%;
+      background:var(--accent);
+      margin-top:.42rem;
+      box-shadow:0 0 0 6px rgba(181,84,47,.12);
+      flex:0 0 auto;
+    }
+
+    .price-box{
+      background:linear-gradient(180deg, rgba(23,20,18,.96), rgba(33,27,22,.94));
+      color:#fbf7f1;
+      border-radius:32px;
+      padding:1.5rem;
+      box-shadow:0 28px 70px rgba(23,20,18,.18);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .price-box::before{
+      content:"";
+      position:absolute;
+      inset:auto auto -40px -40px;
+      width:200px;
+      height:200px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(216,179,106,.28), rgba(216,179,106,0) 70%);
+    }
+
+    .price-box h3{
+      font-size:2.1rem;
+      color:#fff8f2;
+      margin-bottom:.3rem;
+    }
+
+    .price-box p{
+      color:rgba(255,248,242,.72);
+      max-width:34ch;
+    }
+
+    .price-lines{
+      margin:1.2rem 0 1.6rem;
+      display:grid;
+      gap:.85rem;
+    }
+
+    .price-line{
+      display:flex;
+      justify-content:space-between;
+      gap:1rem;
+      padding:.85rem 0;
+      border-bottom:1px solid rgba(255,255,255,.1);
+    }
+
+    .price-line span{
+      color:rgba(255,248,242,.7);
+    }
+
+    .cta{
+      padding:4rem 0 5rem;
+    }
+
+    .cta-box{
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      gap:1.2rem;
+      align-items:stretch;
+      background:linear-gradient(135deg, rgba(255,255,255,.52), rgba(255,255,255,.24));
+      border:1px solid rgba(23,20,18,.08);
+      border-radius:36px;
+      padding:1.2rem;
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(18px);
+    }
+
+    .cta-main{
+      border-radius:28px;
+      padding:1.6rem;
+      min-height:340px;
+      color:#fff9f3;
+      background:
+        linear-gradient(135deg, rgba(181,84,47,.98), rgba(119,51,29,.96)),
+        radial-gradient(circle at 80% 20%, rgba(216,179,106,.22), transparent 20%);
+      position:relative;
+      overflow:hidden;
+      display:grid;
+      align-content:space-between;
+    }
+
+    .cta-main::after{
+      content:"";
+      position:absolute;
+      right:-50px;
+      top:-20px;
+      width:240px;
+      height:240px;
+      border-radius:40% 60% 67% 33% / 42% 31% 69% 58%;
+      background:linear-gradient(135deg, rgba(216,179,106,.82), rgba(255,255,255,.08));
+      transform:rotate(24deg);
+    }
+
+    .cta-main h2{
+      max-width:8ch;
+      color:#fff8f2;
+    }
+
+    .cta-main p{
+      position:relative;
+      z-index:1;
+      max-width:34ch;
+      color:rgba(255,248,242,.85);
+    }
+
+    .contact-panel{
+      border-radius:28px;
+      background:#fffaf4;
+      border:1px solid rgba(23,20,18,.08);
+      padding:1.4rem;
+      display:grid;
+      align-content:start;
+      gap:1rem;
+    }
+
+    .contact-panel h3{
+      font-size:1.9rem;
+    }
+
+    .contact-list{
+      display:grid;
+      gap:.8rem;
+    }
+
+    .contact-item{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:1rem;
+      padding:.95rem 1rem;
+      border-radius:18px;
+      background:#f4eadc;
+      border:1px solid rgba(23,20,18,.06);
+      transition:transform .2s ease, background .25s ease;
+    }
+
+    .contact-item:hover{
+      transform:translateY(-2px);
+      background:#efe1d0;
+    }
+
+    .contact-item b{
+      display:block;
+      margin-bottom:.12rem;
+    }
+
+    .contact-item span{
+      color:var(--muted);
+      font-size:.9rem;
+    }
+
+    .site-footer{
+      padding:1.6rem 0 2.4rem;
+      color:var(--muted);
+      font-size:.92rem;
+    }
+
+    .footer-row{
+      display:flex;
+      justify-content:space-between;
+      gap:1rem;
+      border-top:1px solid var(--line);
+      padding-top:1rem;
+      flex-wrap:wrap;
+    }
+
+    .menu-btn{
+      display:none;
+      width:48px;
+      height:48px;
+      border-radius:14px;
+      border:1px solid rgba(23,20,18,.1);
+      background:rgba(255,255,255,.5);
+      backdrop-filter:blur(10px);
+      align-items:center;
+      justify-content:center;
+      cursor:pointer;
+    }
+
+    .menu-btn span,
+    .menu-btn span::before,
+    .menu-btn span::after{
+      display:block;
+      width:20px;
+      height:2px;
+      background:var(--ink);
+      border-radius:999px;
+      position:relative;
+      transition:.25s ease;
+    }
+
+    .menu-btn span::before,
+    .menu-btn span::after{
+      content:"";
+      position:absolute;
+      left:0;
+    }
+
+    .menu-btn span::before{top:-6px}
+    .menu-btn span::after{top:6px}
+
+    @media (max-width: 980px){
+      .hero-grid,
+      .section-head,
+      .connect,
+      .offers,
+      .cta-box,
+      .how{
+        grid-template-columns:1fr;
+      }
+
+      .section-head p{
+        justify-self:start;
+      }
+
+      .hero-art{
+        min-height:auto;
+      }
+
+      .hero-meta{
+        grid-template-columns:1fr;
+      }
+    }
+
+    @media (max-width: 760px){
+      .nav-links{
+        position:absolute;
+        top:74px;
+        left:1rem;
+        right:1rem;
+        background:rgba(251,247,241,.96);
+        backdrop-filter:blur(14px);
+        border:1px solid rgba(23,20,18,.08);
+        border-radius:20px;
+        padding:1rem;
+        display:none;
+        flex-direction:column;
+        align-items:flex-start;
+        box-shadow:var(--shadow);
+      }
+
+      .nav-links.open{display:flex}
+      .menu-btn{display:inline-flex}
+      .feed-grid,
+      .mini-sections{
+        grid-template-columns:1fr;
+      }
+
+      h1{max-width:9ch}
+      .cta-main,
+      .contact-panel{
+        min-height:auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#topo" class="brand" aria-label="Legenda Express">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <span>Legenda Express</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#conexao">site + rede social</a>
+        <a href="#como-funciona">como funciona</a>
+        <a href="#pacotes">pacotes</a>
+        <a href="#contato">contato</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow intro stagger-1">
+            <span class="dot" aria-hidden="true"></span>
+            presença digital para pequenos negócios
+          </div>
+
+          <h1 class="intro stagger-2">Um site simples. Uma rede social conectada. Uma presença que vende melhor.</h1>
+
+          <p class="intro stagger-3">
+            Criei esta estrutura para divulgar um serviço de textos curtos, legendas e conteúdo para pequenos negócios. O site apresenta a oferta e a conta social funciona como vitrine viva, com identidade visual alinhada e chamadas diretas para contato.
+          </p>
+
+          <div class="hero-actions intro stagger-4">
+            <a class="btn btn-primary" href="#contato">Quero usar esta estrutura</a>
+            <a class="btn btn-secondary" href="#conexao">Ver como fica conectado</a>
+          </div>
+
+          <div class="hero-meta intro stagger-4" aria-label="Resumo do projeto">
+            <div>
+              <strong>1 site</strong>
+              <span>para apresentar serviço, prova e contato</span>
+            </div>
+            <div>
+              <strong>1 perfil social</strong>
+              <span>com bio, posts e visual consistente</span>
+            </div>
+            <div>
+              <strong>1 mensagem</strong>
+              <span>clara em todos os pontos de contato</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art intro stagger-4">
+          <div class="poster">
+            <div class="social-frame" aria-label="Prévia da rede social">
+              <div class="social-top">
+                <div class="profile">
+                  <div class="avatar" aria-hidden="true"></div>
+                  <div>
+                    <b>@legendaexpress</b>
+                    <span>Textos para negócios locais</span>
+                  </div>
+                </div>
+                <div class="mini-chip">online</div>
+              </div>
+
+              <div class="feed-visual">
+                <div class="feed-blob"></div>
+                <div class="feed-note">
+                  <strong>Bio sugerida</strong><br>
+                  Legendas, textos e mensagens para Instagram, WhatsApp e promoções. Atendimento rápido.
+                </div>
+              </div>
+
+              <div class="social-bottom">
+                <div class="icon-row">
+                  <span>♡ 248</span>
+                  <span>↗ 39</span>
+                  <span>✦ salvar</span>
+                </div>
+                <div class="mini-chip">link no perfil</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="conexao">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">estrutura conectada</div>
+            <h2>Site e rede social falando a mesma língua.</h2>
+          </div>
+          <p>
+            Em vez de deixar o perfil solto, a ideia aqui é criar um sistema: a rede social atrai atenção com posts curtos e o site recebe a visita para explicar o serviço, mostrar exemplo, responder dúvidas e transformar interesse em conversa.
+          </p>
+        </div>
+
+        <div class="connect">
+          <article class="panel reveal">
+            <h3>Preview do site</h3>
+            <div class="site-preview">
+              <div class="browser" aria-label="Prévia do site">
+                <div class="browser-bar">
+                  <i></i><i></i><i></i>
+                  <div class="browser-url">legendaexpress.com</div>
+                </div>
+                <div class="browser-body">
+                  <div class="hero-mini">
+                    <h4>Textos que ajudam pequenos negócios a vender.</h4>
+                    <p>Legendas, descrições e mensagens prontas para Instagram, WhatsApp e promoções.</p>
+                  </div>
+
+                  <div class="mini-sections">
+                    <div class="mini-block">
+                      <b>Serviço</b>
+                      <span>Legendas, promoções, chamadas e descrições claras.</span>
+                    </div>
+                    <div class="mini-block">
+                      <b>Contato</b>
+                      <span>WhatsApp, direct e formulário simples.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p style="color:var(--muted); margin:0;">
+                O site serve como base central. Toda postagem da rede social pode apontar para ele, onde a pessoa entende rapidamente o que você oferece.
+              </p>
+            </div>
+          </article>
+
+          <article class="panel reveal">
+            <h3>Conta social sugerida</h3>
+            <div class="social-plan">
+              <div class="profile-card">
+                <div style="display:flex; align-items:center; gap:.85rem;">
+                  <div class="avatar" aria-hidden="true"></div>
+                  <div>
+                    <div class="username">Legenda Express</div>
+                    <div class="handle">@legendaexpress</div>
+                  </div>
+                </div>
+                <div class="pill">bio pronta</div>
+              </div>
+
+              <div class="panel" style="padding:1rem; border-radius:22px; background:#fffaf4;">
+                <strong>Bio</strong>
+                <p style="margin:.45rem 0 0; color:var(--muted);">
+                  Crio legendas, textos curtos e mensagens promocionais para pequenos negócios. Atendimento rápido. Link para orçamento abaixo.
+                </p>
+              </div>
+
+              <div class="feed-grid" aria-label="Prévia dos posts">
+                <div class="feed-post">5 legendas para sua loja em 24h</div>
+                <div class="feed-post">Texto certo para vender sem parecer forçado</div>
+                <div class="feed-post">Posts, promoções e WhatsApp mais claros</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">fluxo simples</div>
+            <h2>Como esse sistema trabalha por você.</h2>
+          </div>
+          <p>
+            O objetivo não é só “estar online”. É criar um caminho simples para a pessoa chegar até você, entender o serviço e pedir orçamento sem fricção.
+          </p>
+        </div>
+
+        <div class="how">
+          <article class="step reveal">
+            <div class="step-num">01</div>
+            <h3>A rede social chama atenção</h3>
+            <p>
+              Posts curtos, stories e destaques mostram exemplos do trabalho, deixam sua proposta clara e criam confiança rapidamente.
+            </p>
+          </article>
+
+          <article class="step reveal">
+            <div class="step-num">02</div>
+            <h3>O site organiza a informação</h3>
+            <p>
+              No site, você concentra bio, serviços, exemplos, pacotes e botões de contato. Tudo fica mais profissional e fácil de entender.
+            </p>
+          </article>
+
+          <article class="step reveal">
+            <div class="step-num">03</div>
+            <h3>O contato vira orçamento</h3>
+            <p>
+              A pessoa entra por WhatsApp ou direct já sabendo o que você faz. Isso reduz explicações longas e melhora a chance de fechar cliente.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pacotes">
+      <div class="container offers">
+        <div class="offer-copy reveal">
+          <div class="eyebrow">serviço principal</div>
+          <h2>Textos rápidos para negócios que precisam vender todos os dias.</h2>
+
+          <div class="list">
+            <div class="list-item">
+              <i aria-hidden="true"></i>
+              <div>
+                <strong>Legendas para Instagram</strong>
+                <div style="color:var(--muted);">Textos curtos, claros e com chamada para ação.</div>
+              </div>
+            </div>
+
+            <div class="list-item">
+              <i aria-hidden="true"></i>
+              <div>
+                <strong>Mensagens para WhatsApp</strong>
+                <div style="color:var(--muted);">Promoções, respostas rápidas e avisos para clientes.</div>
+              </div>
+            </div>
+
+            <div class="list-item">
+              <i aria-hidden="true"></i>
+              <div>
+                <strong>Descrições de produtos e serviços</strong>
+                <div style="color:var(--muted);">Textos objetivos para vender com mais clareza.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="price-box reveal" aria-label="Pacotes sugeridos">
+          <h3>Pacotes sugeridos</h3>
+          <p>Você pode ajustar os valores depois. O importante no início é oferecer algo simples e fácil de comprar.</p>
+
+          <div class="price-lines">
+            <div class="price-line">
+              <div>
+                <strong>Pacote inicial</strong>
+                <span>5 legendas curtas</span>
+              </div>
+              <strong>R$ 35</strong>
+            </div>
+            <div class="price-line">
+              <div>
+                <strong>Pacote padrão</strong>
+                <span>10 legendas + 3 CTAs</span>
+              </div>
+              <strong>R$ 60</strong>
+            </div>
+            <div class="price-line">
+              <div>
+                <strong>Pacote local</strong>
+                <span>legendas + textos para WhatsApp</span>
+              </div>
+              <strong>R$ 90</strong>
+            </div>
+          </div>
+
+          <a href="#contato" class="btn btn-secondary" style="background:rgba(255,255,255,.08); color:#fff8f2; border-color:rgba(255,255,255,.14);">
+            Quero começar
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="cta" id="contato">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-main">
+            <div>
+              <div class="eyebrow" style="background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.16); color:#fff5ee;">
+                pronto para divulgar
+              </div>
+              <h2>Seu site e sua conta social podem nascer juntos.</h2>
+            </div>
+            <p>
+              Use este modelo como ponto de partida: um site enxuto, um nome de perfil definido, uma bio clara e um caminho direto para orçamento.
+            </p>
+          </div>
+
+          <div class="contact-panel">
+            <h3>Pontos de contato</h3>
+
+            <div class="contact-list">
+              <a class="contact-item" href="#" aria-label="Abrir WhatsApp">
+                <div>
+                  <b>WhatsApp</b>
+                  <span>Atendimento rápido para orçamento</span>
+                </div>
+                <strong>abrir ↗</strong>
+              </a>
+
+              <a class="contact-item" href="#" aria-label="Abrir Instagram">
+                <div>
+                  <b>Instagram</b>
+                  <span>@legendaexpress</span>
+                </div>
+                <strong>visitar ↗</strong>
+              </a>
+
+              <a class="contact-item" href="mailto:contato@legendaexpress.com" aria-label="Enviar e-mail">
+                <div>
+                  <b>E-mail</b>
+                  <span>contato@legendaexpress.com</span>
+                </div>
+                <strong>enviar ↗</strong>
+              </a>
+            </div>
+
+            <div class="panel" style="padding:1rem; border-radius:20px; background:#f7eee2;">
+              <strong>Conta sugerida para abrir</strong>
+              <p style="margin:.4rem 0 0; color:var(--muted);">
+                Nome: <strong>Legenda Express</strong><br>
+                Usuário: <strong>@legendaexpress</strong><br>
+                Bio: <strong>Legendas, textos curtos e mensagens para pequenos negócios. Chame no WhatsApp para orçamento.</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>Legenda Express — estrutura de divulgação para serviço digital.</div>
+      <div>Site + rede social com identidade alinhada.</div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    menuBtn.addEventListener('click', () => {
+      const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!expanded));
+      navLinks.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
